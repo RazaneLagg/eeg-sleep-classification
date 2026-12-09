@@ -68,6 +68,3 @@ jupyter notebook
 
 ---
 
-## 👩‍💻 Author
-
-**Razane Lagagna** — Individual project — ENSIA, 2024
